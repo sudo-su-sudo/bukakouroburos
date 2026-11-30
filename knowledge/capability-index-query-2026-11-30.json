@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-11-30T11:34:10Z",
+  "file_count": 5,
+  "top_recent": [
+    {
+      "path": "task-domain/log.md",
+      "size": 4986,
+      "mtime": "2026-11-30T11:33:56Z"
+    },
+    {
+      "path": "task-domain/capability-frontier.md",
+      "size": 3432,
+      "mtime": "2026-11-30T11:33:48Z"
+    },
+    {
+      "path": "task-domain/instance-history.md",
+      "size": 6063,
+      "mtime": "2026-11-30T11:33:43Z"
+    },
+    {
+      "path": "task-domain/next-actions.md",
+      "size": 1267,
+      "mtime": "2026-11-30T11:33:35Z"
+    },
+    {
+      "path": "task-domain/state.json",
+      "size": 435,
+      "mtime": "2026-11-30T11:33:33Z"
+    }
+  ],
+  "note": "Zero-brief query of durable capability artifacts. Use to identify next expansion without re-scanning GitHub."
+}
