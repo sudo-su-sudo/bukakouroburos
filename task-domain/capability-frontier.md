@@ -70,3 +70,5 @@ PLACEHOLDER_FRONT
 - zero-brief capability-index-query.py emits ranked recent artifacts without GitHub re-scan (cycle 72)
 
 - zero-brief capability-index-query.py emits ranked recent artifacts without GitHub re-scan (cycle 73)
+
+- zero-brief capability-index-query.py emits ranked recent artifacts without GitHub re-scan (cycle 74)
