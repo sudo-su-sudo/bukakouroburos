@@ -1,6 +1,6 @@
 {
-  "cycle_count": 73,
-  "last_cycle": "2026-12-07T11:34:04Z",
+  "cycle_count": 74,
+  "last_cycle": "2026-12-08T11:34:14Z",
   "priority_queue": [
     "run capability-index-query.py zero-brief periodically",
     "re-score shadow aliases after any skill change",
@@ -8,5 +8,5 @@
     "NEVER create another recursive/compound/task-domain skill",
     "extend recall with weighted scoring if needed"
   ],
-  "notes": "Cycle 73 completed capability-index-query zero-brief."
+  "notes": "Cycle 74 completed capability-index-query zero-brief."
 }
