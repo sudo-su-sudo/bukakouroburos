@@ -1,6 +1,6 @@
 # Next Actions
 
-Updated: 2026-12-13T11:34:20Z after cycle 79 (capability-index-query).
+Updated: 2026-12-14T11:34:12Z after cycle 80 (capability-index-query).
 
 **Durable store:** `github.com/sudo-su-sudo/compounding-agency`  
 Every cycle: BOOTSTRAP from GitHub → execute → SHUTDOWN push. Local files alone die.
