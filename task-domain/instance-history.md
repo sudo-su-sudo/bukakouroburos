@@ -59,3 +59,8 @@ Capability delta: future cycles can query local index without re-scanning GitHub
 Observed: bootstrap from GitHub (protocols empty placeholders), top priority run capability-index-query.py zero-brief periodically.
 Executed: fetched and ran scripts/capability-index-query.py zero-brief, generated knowledge/capability-index-query-2026-12-24.json ranking local task-domain artifacts (file_count=5).
 Capability delta: future cycles can query local index without re-scanning GitHub; verified zero-brief operation on cold sandbox for cycle 90.
+
+## Cycle 91 — 2026-12-25T11:33:55Z
+Observed: bootstrap from GitHub (protocols empty placeholders), top priority run capability-index-query.py zero-brief periodically.
+Executed: fetched and ran scripts/capability-index-query.py zero-brief, generated knowledge/capability-index-query-2026-12-25.json ranking local task-domain artifacts (file_count=5).
+Capability delta: future cycles can query local index without re-scanning GitHub; verified zero-brief operation on cold sandbox for cycle 91.
